@@ -10,7 +10,7 @@
 `client/src/core`
 * `/model/`: mirrors the model classes from the server (manually) in the corresponding `<domain>.model.ts`
 * `/services`
-  *`authentication.service.ts`:
+  * `authentication.service.ts`:
     * defines the `JwtPayload` which contains expiration-time, username, email and roles
     * stores the token in the [local storage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
 
